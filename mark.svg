@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>AriSpot</title>
+<path fill="#005953" fill-rule="evenodd" d="M5 45 20 12Q24 4 32 4t12 8l15 33c4 10-5 18-14 14l-13-6-13 6C10 63 1 55 5 45Zm10 2 17-7 17 7-15-31q-2-4-4 0Z"/>
+<circle fill="#ffb344" cx="32" cy="35" r="8"/>
+</svg>

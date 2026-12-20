@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fffbf4">
+<meta name="robots" content="noindex">
+<title>Sources &amp; tools | AriSpot</title>
+<meta name="description" content="Explore AriSpot by AriadSense. See how a tabletop prototype uses a camera to estimate whether a missing item is hidden, moved or off the table.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap bar">
+<a class="brand" href="./" aria-label="AriSpot home"><img src="mark.svg" width="46" height="46" alt="">AriSpot</a>
+<button class="menu" type="button" hidden aria-controls="nav" aria-expanded="false">Menu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg></button>
+<nav id="nav" aria-label="Main">
+<a href="./#problem">The problem</a><a href="./#product">Our product</a><a href="./#technology">Technology</a><a href="./#audience">Who it’s for</a><a href="./#story">Our story</a>
+<a class="btn" href="./#contact">Connect with us <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</nav>
+</div></header>
+<main id="main" class="wrap space sources">
+<a class="textlink" href="./">← AriSpot home</a>
+<h1>Sources &amp; tools</h1>
+<p class="lead">Where the numbers and images come from, and what each prototype has shown.</p>
+<section id="paper"><h2>Tabletop research</h2>
+<p>AriadSense project research, <cite>Multimodal Intelligent Visual Perception Assistance System for the Visually Impaired</cite>, English final manuscript, December 19, 2026. This is a team research report. The manuscript is held by the team.</p>
+<ul>
+<li><strong>Table 2</strong> covers two scenes, 176 scripted activities and 8,748 sampled frames. A single operator carried out the activities.</li>
+<li><strong>Table 3</strong> reports results on 301 questions about items directly affected by an activity. The other 1,483 questions covered items that the current activity did not directly affect. In continuous use on these recordings, CAAM reached 72.1% on the 301 questions. Time-decay, the strongest of five baselines in this test, reached 52.8%. This method treats an item as more likely to have moved as time passes.</li>
+<li><strong>Tables 3 and B1</strong> show a second test with earlier errors corrected before each activity. CAAM answered 252 of 301 correctly (83.7%). Appearance matching reached 78.4%. The team selected settings separately for each test, so correcting earlier errors alone cannot explain the difference between the two CAAM scores.</li>
+<li><strong>Tables 3, 4 and 7</strong> support the breakdown by item state, the comparison of cues and the 24 swap errors out of 49. Section 6.1 discusses limitations.</li>
+</ul><a href="./#results">See test conditions and results</a></section>
+<section id="methods"><h2>Computer vision tools</h2>
+<p><a href="https://docs.ultralytics.com/models/yolo11">Ultralytics, YOLO11</a> (2024). The test used YOLO11m for objects and YOLO11m-pose for wrist positions.</p>
+<p>Oquab et al., <a href="https://arxiv.org/abs/2304.07193">DINOv2: Learning Robust Visual Features without Supervision</a> (2023). CAAM uses visual features to compare object appearances.</p>
+<a href="./#technology">Explore the method</a></section>
+<section id="media"><h2>Images and video</h2>
+<p><strong>Kitchen scene.</strong> An AI-generated illustration of the glasses example in the team’s pitch. The label illustrates the idea. The glasses were outside the tabletop experiment.</p>
+<p><strong>Mouse comparison.</strong> Original photographs from Figure 1 of the team report, with new web labels and outlines. Panels (a) and (b) show steps 6 and 7 in Zone C. Panels (c) and (d) show a separate event at step 28 in Zone A. The search suggestions explain the estimates in everyday language.</p>
+<p><strong>Visibility and setup.</strong> Figure 3 supplies the cropped before-and-after patches. Figure 5 supplies both six-zone photographs. Letter labels run from A to F on each table.</p>
+<p><strong>Earlier prototype.</strong> The team’s first desk recording, 3.0–3.8 seconds, cropped and muted. The poster and detection still come from the team’s corresponding desk frame and report. Scores on the detector boxes describe detections. They do not measure successful searches.</p>
+<a href="./#product">Compare tabletop events</a> · <a href="./#story">Watch the desk clip</a></section>
+<section><h2>Product plans and pricing</h2>
+<p>AriadSense, <cite>Conrad Challenge China 2026–2027 Lean Canvas and Innovation Brief</cite>, revised team draft, December 2026. The opening pitch, validation section and business model inform the household example, intended pilots and prices. Five cameras and twelve months of software would cost US$500 + 12 × US$9.90 = US$618.80, excluding the computer.</p>
+<p>The two prototypes run independently. The team’s voice pipeline includes snapshot capture and cloud processing. No home or participant trials have taken place.</p><a href="./#faq">Read the privacy FAQ</a></section>
+<section><h2>Design and AI assistance</h2>
+<p>OpenAI’s ChatGPT and Codex assisted with planning, source checks, English copy, visual design, the original SVG mark, website development and browser testing in December 2026. OpenAI image generation produced the kitchen illustration. The experimental media comes from the project team.</p>
+<p>In December 2026, Google Gemini in Antigravity reviewed screenshots and draft copy, suggested English revisions and checked how we described the experiments, privacy and proposed pricing. This review did not involve testing the prototype.</p>
+<p>Typefaces are locally hosted under the SIL Open Font License. <a href="manrope-license.txt">Manrope license</a> and <a href="atkinson-license.txt">Atkinson Hyperlegible license</a>.</p>
+<a href="./#contact">Contact AriadSense</a></section>
+</main>
+<footer><div class="wrap bar"><strong>AriSpot by AriadSense</strong><div><a href="./#faq">FAQ</a><a href="sources.html">Sources &amp; tools</a><a href="#top">Back to top ↑</a></div></div></footer>
+</body></html>
+

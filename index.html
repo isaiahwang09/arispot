@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fffbf4">
+<meta name="robots" content="noindex">
+<title>AriSpot | Tag-Free Object Finder</title>
+<meta name="description" content="Explore AriSpot by AriadSense. See how a tabletop prototype uses a camera to estimate whether a missing item is hidden, moved or off the table.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<header><div class="wrap bar">
+<a class="brand" href="./" aria-label="AriSpot home"><img src="mark.svg" width="46" height="46" alt="">AriSpot</a>
+<button class="menu" type="button" hidden aria-controls="nav" aria-expanded="false">Menu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg></button>
+<nav id="nav" aria-label="Main">
+<a href="#problem">The problem</a><a href="#product">Our product</a><a href="#technology">Technology</a><a href="#audience">Who it’s for</a><a href="#story">Our story</a>
+<a class="btn" href="#contact">Connect with us <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+</nav>
+</div></header>
+<main id="main">
+<section class="hero wrap" aria-labelledby="title">
+<div class="intro">
+<p class="eyebrow"><span class="pulse"></span>AriSpot by AriadSense</p>
+<h1 id="title">Find everyday<br>items <em>without tags.<svg viewBox="0 0 360 24" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" stroke="none" d="M2 17Q145-9 325 7Q366 12 358 17C214 8 97 13 8 23Q-1 23 2 17"/></svg></em></h1>
+<p class="lead">Covered up or taken away? Register an item once. Our tabletop prototype uses one fixed camera to estimate where to look when the item disappears from view.</p>
+<div class="actions"><a href="#product" class="btn">See the prototype <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+<a class="textlink" href="#results">Explore the results <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a></div>
+</div>
+<figure class="kitchen">
+<img src="kitchen.webp" alt="Illustration of glasses left beside a folded newspaper and a coffee mug on a sunlit table." width="1536" height="1024" fetchpriority="high">
+<div class="locator" aria-hidden="true"><span><svg viewBox="0 0 28 20"><path d="m2 11 2-8m22 8-2-8M11 12q3-3 6 0"/><circle cx="6.5" cy="13" r="4.5"/><circle cx="21.5" cy="13" r="4.5"/></svg>Glasses</span></div>
+<figcaption>AI illustration · Glasses weren’t tested</figcaption>
+</figure>
+</section>
+<section id="problem" class="dark"><div class="wrap problem">
+<div><p class="eyebrow">The problem</p>
+<h2>You know where you left them.<br><em>What happened next?</em></h2></div>
+<p>You left your glasses on the kitchen table. Someone put down a newspaper. Do you lift the paper or start looking in another room?</p>
+<svg class="trail" viewBox="0 0 340 160" aria-hidden="true"><path stroke-dasharray="6 9" d="M0 147C35 40 160 75 135 112C106 150 45 65 224 45"/><g transform="translate(212 19) rotate(15 50 40)" stroke-width="4"><circle cx="27" cy="52" r="22"/><circle cx="86" cy="52" r="22"/><path d="M49 48q7-6 15 0M6 47 12 7q1-9 13-5m82 45L101 7Q99-2 88 2"/></g></svg>
+</div></section>
+<section id="product" class="wrap space">
+<div class="section-title"><div><p class="eyebrow">Our product</p><h2>One mouse.<br>Hidden or taken away?</h2></div>
+<p>Several computer mice share this desk. Follow the outline around one mouse’s location in two separate tests. A box hides it in one. A hand takes it away in the other.</p></div>
+<div class="choices" role="group" aria-label="Select a tabletop event" hidden>
+<button aria-controls="covered" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-5 9 5v10l-9 5-9-5Zm0 0 9 5 9-5m-9 5v10M8 4l9 5"/></svg>Covered up</button>
+<button aria-controls="removed" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4H4v16h7M8 12h13m-6-6 6 6-6 6"/></svg>Taken away</button>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<article class="event" id="covered">
+<div class="pair"><figure><div class="shot"><img src="event0.webp" width="417" height="363" alt="A wired mouse sits beside a travel mug in Zone C."><span aria-hidden="true"></span></div><figcaption>Step 6 · Visible</figcaption></figure><figure><div class="shot"><img src="event1.webp" width="417" height="363" alt="A box obscures the mouse. The dashed outline marks its last known spot."><span aria-hidden="true"></span></div><figcaption>Step 7 · Covered</figcaption></figure></div>
+<div class="call"><p class="eyebrow">Steps 6–7 · Middle left</p>
+<h3>Likely still in Zone C</h3>
+<p>A box blocked the mouse and part of the surrounding desk. The prototype kept the mouse in the same zone.</p>
+<p class="advice">Check behind the box first.</p>
+</div>
+</article><article class="event" id="removed">
+<div class="pair"><figure><div class="shot"><img src="event2.webp" width="417" height="363" alt="A hand reaches near the mouse beside a purple flask in Zone A."><span aria-hidden="true"></span></div><figcaption>Step 28 · During the reach</figcaption></figure><figure><div class="shot"><img src="event3.webp" width="417" height="363" alt="The dashed outline now frames bare tabletop beside the flask."><span aria-hidden="true"></span></div><figcaption>Step 28 · After the reach</figcaption></figure></div>
+<div class="call"><p class="eyebrow">Separate event · Step 28</p>
+<h3>Likely off the table</h3>
+<p>This time the mouse started in Zone A, at the front left. A hand covered it, then revealed an empty spot. The other mice were still on the desk.</p>
+<p class="advice">Look beyond the table. Where it went is unknown.</p>
+</div>
+</article>
+</div>
+<div class="meta"><span>Solid outline = mouse or reaching hand. Dashed outline = last known spot.</span><a href="sources.html#media">Test images · Fig. 1</a></div>
+</section>
+<section id="technology" class="mint"><div class="wrap space tech">
+<div><p class="eyebrow">Technology</p><h2>How can a camera remember what it can’t see?</h2>
+<p>We call our method <strong>Cause-Aware Anchor Memory (CAAM)</strong>. It weighs the reasons an item might disappear before changing its location.</p>
+<figure class="cues">
+<div><img loading="lazy" src="cues0.webp" alt="Reference mouse"><img loading="lazy" src="cues1.webp" alt="Changes extend beyond the mouse"><strong>Covered</strong></div><div><img loading="lazy" src="cues2.webp" alt="Reference mouse near a flask"><img loading="lazy" src="cues3.webp" alt="Change limited to the old mouse position"><strong>Empty spot</strong></div><div><img loading="lazy" src="cues4.webp" alt="Reference flask"><img loading="lazy" src="cues5.webp" alt="Little change around the flask"><strong>Missed detection</strong></div>
+<figcaption>Before and after. Orange shows what changed. <a href="sources.html#media">Fig. 3</a></figcaption></figure></div>
+<div><ol>
+<li><h3>Remember the starting point</h3>One fixed camera watches a table divided into six zones. At registration, CAAM saves the item’s location and appearance.</li>
+<li><h3>Look for a reach</h3>A wrist passing close to the item makes a move more likely. It can’t prove someone touched it.</li>
+<li><h3>Check the old spot</h3>Once the scene settles, a wider change suggests a cover. A bare spot suggests a move. If little changed, the detector may simply have missed the item.</li>
+<li><h3>Update the location</h3>CAAM compares all registered items together. Each sighting can match only one item. The answer is a zone or “off the table.”</li>
+</ol>
+<details><summary>Technical details</summary><p>A local CPU processes video sampled at five frames per second. YOLO11m detects objects, YOLO11m-pose locates wrists and DINOv2 compares appearances. A Bayesian model weighs these clues alongside position and visibility. The Hungarian algorithm assigns matches one to one.</p><p>Registration needs no new model training. The output gives a search area, without the precision needed to guide a hand. <a href="sources.html#methods">Method references</a></p></details></div>
+</div></section>
+<section id="results" class="wrap space">
+<p class="eyebrow">Tabletop results</p><h2>How often did CAAM get the location right?</h2>
+<div class="split proof">
+<div><p>One person performed 176 scripted activities on two tables. Of 1,784 location questions, 301 were about items directly affected by the activity. We focus on those 301 because that’s when the location might need updating.</p>
+<table class="scores"><caption>Continuous run · Earlier errors carried forward</caption>
+<thead><tr><th scope="col">Method</th><th scope="col">Accuracy</th></tr></thead>
+<tbody><tr><th scope="row">CAAM<span class="bar-track" aria-hidden="true"><span></span></span></th><td>72.1%</td></tr>
+<tr><th scope="row">Time-decay <small>Best of five comparison methods</small><span class="bar-track" aria-hidden="true"><span></span></span></th><td>52.8%</td></tr></tbody></table>
+<p>CAAM led by <strong>19.3 percentage points</strong> in this test. <a href="sources.html#paper">Table 3</a></p>
+<p><strong>One activity at a time.</strong> With earlier errors corrected before each activity, CAAM got <strong>252 of 301 right (83.7%)</strong>. Appearance matching reached 78.4%. We tuned each test separately.</p>
+<p class="advice">These scores measure location estimates. We haven’t run user trials or measured how often people recover an item.</p></div>
+<div><figure class="tables"><img loading="lazy" src="scenes0.webp" alt="First table with zones A and B at the front, C and D in the middle, E and F at the back."><img loading="lazy" src="scenes1.webp" alt="Second table with the same six search zones under a separate camera."><figcaption>One fixed camera per setup. Nine items registered on the first table and eleven on the second. <a href="sources.html#paper">Fig. 5</a></figcaption></figure>
+<p class="failure"><strong>What still trips it up?</strong> Two objects can trade places while both spots still look occupied. Swaps accounted for 24 of 49 errors in the corrected-start test.</p>
+<details><summary>Which changes were hardest to detect?</summary><p>With earlier errors corrected, CAAM got 97.3% right for hidden items, 84.9% for items off the table and 60.5% for moves between zones. <a href="sources.html#paper">Tables 3 &amp; 7</a></p></details>
+<details><summary>How much did the clues help?</summary><p>With those same corrections, appearance matching scored 78.4%. A version using the wrist cue scored 77.4% and one using the visibility cue scored 79.1%. CAAM with both reached 83.7%. <a href="sources.html#paper">Table 4</a></p></details>
+<details><summary>How did we test it?</summary><p>We sampled 8,748 frames. For each test, we tuned settings on one scene, tested on the other and reversed their roles. Both the starting memory and the settings differed between tests. The other 1,483 questions concerned items the current activity didn’t directly affect. We tested CAAM separately from voice search. <a href="sources.html#paper">Study notes</a></p></details></div></div>
+</section>
+<section id="audience" class="dark"><div class="wrap space split">
+<div><p class="eyebrow">Who it’s for</p><h2>One home, many hands.</h2>
+<p>We’re designing AriSpot for U.S. households that already use indoor cameras. A parent could subscribe, and everyone who shares the table could use it.</p>
+<p><strong>Where does the video go?</strong> CAAM processed recorded tabletop video on a local CPU. A separate voice prototype saves snapshots and can send audio and images to a cloud service. <a href="#privacy">Read about privacy</a></p>
+<details><summary>Why use a camera?</summary><p>A tray works if everyone puts things back. A tracker can travel with a bag. A camera can give a clue about a small, untagged item left on a shared table. It needs a clear view of the area and everyone’s agreement about what it observes.</p></details>
+<details><summary>What would a pilot measure?</summary><p>We’d like university vision labs to repeat the toughest tests, including swaps. In future home pilots, we’d measure setup time, searches completed without help, misleading answers and willingness to pay. Once voice and memory work together, we’d like to test spoken guidance with blind and low-vision participants.</p><p>If trials go well, we’ll explore direct sales and licensing with camera makers.</p></details></div>
+<div class="price"><h3>Proposed household pricing</h3>
+<p class="amount">US$9.90 <span>/ month</span></p><p>Software for up to five compatible cameras in a future home version. A suitable local computer is required.</p>
+<hr><p><strong>Optional five-camera kit · US$500 once</strong><br>The kit excludes the computer and subscription.</p>
+<p><strong>First year with the kit · US$618.80</strong><br>US$500 plus 12 months of software.</p>
+<small>We tested one fixed camera per table. Camera compatibility, computer requirements and willingness to pay still need testing. No orders are open.</small>
+<a class="textlink" href="#contact">Discuss a pilot →</a></div>
+</div></section>
+<section id="story" class="wrap space split story">
+<div><p class="eyebrow">Our story</p><h2>It started with a cup.</h2>
+<p>While volunteering at a residential care home for blind people, Isaiah saw how moving a cup just a little could leave someone searching by touch.</p>
+<p>Our first prototype let people ask about objects a camera could see. But what should it say when the cup disappears from view? That question led to our tabletop memory experiments.</p>
+<h3>Two working prototypes</h3>
+<p>The voice finder and CAAM run separately. We plan to connect them so that spoken questions can draw on remembered locations. Linking cameras across rooms is also future work.</p>
+<p class="names"><strong>AriadSense</strong><br>Isaiah Wang &amp; James Zhou</p></div>
+<div><figure class="early"><p class="eyebrow">Early detector · Silent clip · 0.8 s</p><div class="pair">
+<div><video src="desk.mp4" preload="metadata" controls muted playsinline poster="desk.webp" aria-label="Earlier camera view, silent, 0.8 seconds" aria-describedby="transcript"><track kind="descriptions" src="desk.vtt" srclang="en" label="English"></video><strong>Camera view</strong></div>
+<div><img loading="lazy" src="detection.webp" alt="Original green detection boxes around two bottles on a black desk."><strong>Detected objects</strong></div>
+</div><figcaption id="transcript">Two bottles sit in front of a keyboard. The green boxes show what the detector saw. This clip shows the camera view only, with no voice exchange. <a href="sources.html#media">Media notes</a></figcaption></figure>
+<div class="vision"><p class="eyebrow">Our vision</p><p>Your space remembers the things you choose.</p></div></div>
+</section>
+<section id="contact" class="mint"><div class="wrap space split">
+<div id="faq"><p class="eyebrow">FAQ</p><h2>Common questions</h2>
+<details><summary>Do I have to tag every item?</summary><p>No. Register each supported item once, with its starting position in the camera’s view.</p></details>
+<details><summary>Can it tell me which room an item went to?</summary><p>CAAM can estimate that something left the table. Its destination beyond that view is unknown. Multi-room tracking is planned.</p></details>
+<details><summary>Can I ask about a hidden item by voice?</summary><p>Not yet. The voice prototype can only help with visible objects. It can’t query CAAM’s memory yet.</p></details>
+<details id="privacy"><summary>What happens to images and audio?</summary><p>We tested CAAM on recorded tabletop video. A local computer updated locations using small reference images and item records. One version of our separate voice prototype saves snapshots and can send audio and images to a cloud service to answer questions.</p><p>We haven’t set a household retention period. Deletion controls, speaker verification and permissions for specific areas are planned. We want everyone at home to agree on what a camera can observe.</p></details>
+<details><summary>Can I buy it or use my own cameras?</summary><p>AriSpot is still a prototype. We haven’t verified compatibility with consumer camera brands. We’re looking for research and household pilot partners.</p></details></div>
+<div class="contact"><p class="eyebrow">Connect with us</p><h2>Help test what comes next.</h2>
+<p>What goes missing at home? Tell us where you last saw it and where you found it.</p><p>We’d like to hear from labs that can repeat the tabletop tests, accessibility researchers interested in spoken guidance and camera makers who can help check compatibility.</p>
+<div class="actions"><a class="btn" href="mailto:wanghuxiaobo25@shphschool.com?subject=Pilot%20inquiry">Discuss a pilot ↗</a><a class="textlink" href="mailto:wanghuxiaobo25@shphschool.com?subject=Product%20question">Ask a question ↗</a></div>
+<div class="email"><a href="mailto:wanghuxiaobo25@shphschool.com">wanghuxiaobo25@shphschool.com</a><button hidden class="copy" aria-label="Copy email address"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M5 16H3V3h13v2"/></svg></button></div><span role="status"></span>
+</div></div></section>
+</main>
+<footer><div class="wrap bar"><strong>AriSpot by AriadSense</strong><div><a href="#faq">FAQ</a><a href="sources.html">Sources &amp; tools</a><a href="#top">Back to top ↑</a></div></div></footer>
+</body></html>
+
